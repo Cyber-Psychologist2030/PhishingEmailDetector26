@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PhishGuard - Phishing Email Detector</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <h1><span class="shield">&#128737;</span> PhishGuard</h1>
+    <p class="tagline">Not just detects phishing. Explains why your brain falls for it.</p>
+  </header>
+
+  <main class="container">
+
+    <div class="demo-row">
+      <button class="demo-btn" data-demo="safe">Try Safe Example</button>
+      <button class="demo-btn" data-demo="jazzcash">Try JazzCash Scam</button>
+      <button class="demo-btn" data-demo="prize">Try Prize Scam</button>
+    </div>
+
+    <section class="card">
+      <h2>Check an Email</h2>
+
+      <label for="sender">Sender Email</label>
+      <input type="text" id="sender" placeholder="e.g. support@jazzcash.com.pk" />
+
+      <label for="subject">Subject</label>
+      <input type="text" id="subject" placeholder="e.g. Your account will be blocked!" />
+
+      <label for="body">Email Body</label>
+      <textarea id="body" rows="6" placeholder="Paste the full email text here..."></textarea>
+
+      <label for="link">Link in Email (optional)</label>
+      <input type="text" id="link" placeholder="e.g. https://bit.ly/xyz" />
+
+      <button id="checkBtn" class="primary-btn">Check Email</button>
+    </section>
+
+    <section class="card result-card hidden" id="resultCard">
+      <div class="score-area">
+        <div class="score-circle" id="scoreCircle"><span id="scoreNum">0</span></div>
+        <div class="score-label" id="riskLabel">Safe</div>
+      </div>
+
+      <h3>Tricks Found</h3>
+      <ul id="tricksList" class="tricks-list"></ul>
+
+      <h3>Advice</h3>
+      <div class="advice-box" id="adviceBox"></div>
+    </section>
+
+    <section class="card breakdown-card hidden" id="breakdownCard">
+      <h3>Score Breakdown</h3>
+      <div id="breakdownBars"></div>
+    </section>
+
+    <section class="learn-section">
+      <h2>Learn the Psychology</h2>
+      <div class="learn-grid">
+        <div class="card learn-card">
+          <h4>&#9200; Urgency</h4>
+          <p class="psy">Urgency creates panic. The brain uses fast thinking and skips checking.</p>
+          <p class="example">Pakistan example: "Your JazzCash account will expire in 2 hours!"</p>
+        </div>
+        <div class="card learn-card">
+          <h4>&#128274; Fear</h4>
+          <p class="psy">Fear triggers amygdala hijack. You obey to avoid punishment.</p>
+          <p class="example">Pakistan example: "FIA has filed a case against your CNIC."</p>
+        </div>
+        <div class="card learn-card">
+          <h4>&#127942; Authority</h4>
+          <p class="psy">Milgram effect - we obey people who sound official.</p>
+          <p class="example">Pakistan example: "NADRA official notice: verify your ID card."</p>
+        </div>
+        <div class="card learn-card">
+          <h4>&#128176; Greed</h4>
+          <p class="psy">Curiosity + reward. The brain focuses on the prize and ignores the risk.</p>
+          <p class="example">Pakistan example: "You won the Easypaisa Rs. 500,000 prize!"</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">Built by a Cyber Psychology student | For learning only</footer>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
